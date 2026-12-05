@@ -39,7 +39,7 @@
     "clean": "rimraf lib"
   },
   "dependencies": {
-    "isomorphic-git": "^1.44.20"
+    "isomorphic-git": "^1.44.22"
   },
   "devDependencies": {
     "@babel/core": "^7.29.16",
