@@ -42,9 +42,9 @@
     "isomorphic-git": "^1.45.3"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.17",
-    "@babel/preset-env": "^7.29.17",
-    "@babel/preset-typescript": "^7.29.17",
+    "@babel/core": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-typescript": "^8.1.5",
     "@cybozu/eslint-config": "^22.0.2",
     "@jest/globals": "^30.5.2",
     "@jest/reporters": "^29.7.0",
