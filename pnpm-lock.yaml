@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       isomorphic-git:
-        specifier: ^1.45.11
+        specifier: ^1.45.12
         version: 1.45.13
     devDependencies:
       '@babel/core':
