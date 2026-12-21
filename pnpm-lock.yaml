@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       isomorphic-git:
-        specifier: ^1.45.13
-        version: 1.45.13
+        specifier: ^1.45.14
+        version: 1.45.14
     devDependencies:
       '@babel/core':
         specifier: ^7.29.20
@@ -2729,8 +2729,8 @@ packages:
   isexe@2.0.0:
     resolution: {integrity: sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==}
 
-  isomorphic-git@1.45.13:
-    resolution: {integrity: sha512-ZSmILUOwSvfxhznoiGwkgG71NwLfJ/WVatudX3oJPf9nHvZQpjgpDc8/QheKQaBeiIF205b9sBBsQu3SpMavcw==}
+  isomorphic-git@1.45.14:
+    resolution: {integrity: sha512-sQ8rQOXoJoP53GBW8uLHxO8E0SlwTV1OPtzMeH3kwPZjVGKoJWZwV5InMsM+ouuh5cRo7paT9frlUUbXPXQJVA==}
     engines: {node: '>=14.17'}
     hasBin: true
 
@@ -7280,7 +7280,7 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  isomorphic-git@1.45.13:
+  isomorphic-git@1.45.14:
     dependencies:
       async-lock: 1.4.1
       clean-git-ref: 2.0.1
