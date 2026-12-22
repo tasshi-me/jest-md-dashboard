@@ -20,7 +20,7 @@
   "type": "module",
   "exports": "./lib/index.js",
   "engines": {
-    "node": ">=22.24.0"
+    "node": ">=26.15.0"
   },
   "packageManager": "pnpm@10.34.10",
   "scripts": {
