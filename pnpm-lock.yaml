@@ -70,8 +70,8 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       release-please:
-        specifier: ^17.13.0
-        version: 17.13.0
+        specifier: ^17.13.1
+        version: 17.13.1
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
@@ -3543,8 +3543,8 @@ packages:
     resolution: {integrity: sha512-ZBYo+KTM71P9fdt2tN1WQKGxx0r0VJ/UrVzBAN/x+gLxU8h+jA5D4Alhc66PkrNk/Ii3wP4rcZ1F3M98qxWnDQ==}
     hasBin: true
 
-  release-please@17.13.0:
-    resolution: {integrity: sha512-BNTgilAUIeajHTwNSekW5gyw0G1ECjevrl2HcDsvASwg6wqV6e5JLAVKgcwHYhsxr8PaEyny3v/3bvKoubPVdg==}
+  release-please@17.13.1:
+    resolution: {integrity: sha512-D3vsibUdYFpEQb5ya931YTRcVkNURtnB684lr1bjPh2wAXqfDvWY19UDUYZZmfZ29MtjLwBt+gNXh6WjOV+WYQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -3623,6 +3623,11 @@ packages:
 
   semver@7.7.3:
     resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -6286,7 +6291,7 @@ snapshots:
       handlebars: 4.7.8
       json-stringify-safe: 5.0.1
       meow: 8.1.2
-      semver: 7.7.3
+      semver: 7.8.6
       split: 1.0.1
 
   conventional-commits-filter@3.0.0:
@@ -8185,7 +8190,7 @@ snapshots:
     dependencies:
       hosted-git-info: 4.1.0
       is-core-module: 2.16.1
-      semver: 7.7.3
+      semver: 7.8.6
       validate-npm-package-license: 3.0.4
 
   normalize-path@3.0.0: {}
@@ -8478,7 +8483,7 @@ snapshots:
     dependencies:
       jsesc: 3.1.0
 
-  release-please@17.13.0:
+  release-please@17.13.1:
     dependencies:
       '@conventional-commits/parser': 0.4.1
       '@google-automations/git-file-utils': 3.2.0
@@ -8503,7 +8508,7 @@ snapshots:
       jsonpath-plus: 10.3.0
       node-html-parser: 9.0.22
       parse-github-repo-url: 1.4.1
-      semver: 7.7.3
+      semver: 7.8.6
       type-fest: 3.13.1
       typescript: 4.9.5
       unist-util-visit: 2.0.3
@@ -8581,6 +8586,8 @@ snapshots:
   semver@6.3.1: {}
 
   semver@7.7.3: {}
+
+  semver@7.8.6: {}
 
   set-function-length@1.2.2:
     dependencies:
